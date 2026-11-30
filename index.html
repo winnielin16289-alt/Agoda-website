@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>收件匣</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 上方：網站導覽橫幅 -->
+  <header class="top-navbar">
+    <div class="navbar-inner">
+      <div class="nav-left">
+        <a href="#" class="brand-logo">
+          <img alt="Agoda Logo" width="110" height="44" src="https://cdn6.agoda.net/images/kite-js/logo/agoda/color-default.svg">
+        </a>
+      </div>
+
+      <!-- 上方右側：用戶個人資訊區與 A金回饋 -->
+      <div class="nav-right">
+        <div class="user-profile" id="user-profile-btn">
+          <div class="avatar-wrapper">
+            <div class="avatar">A</div>
+          </div>
+          <div class="user-details">
+            <span class="user-name">Alice</span>
+            <div class="vip-tag">
+              <span class="vip-dark">★ VIP</span>
+              <span class="vip-bronze">銅級</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- A金回饋餘額 -->
+        <div class="agoda-cash" id="cash-btn">
+          <span class="cash-icon">a</span>
+          <span>NT$ 0</span>
+          <span class="dropdown-arrow">▼</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-container">
+    <!-- 左側導覽選單 -->
+    <aside class="sidebar">
+      <ul id="sidebar-menu">
+        <li>我的行程</li>
+        <li class="active" id="msg-menu-item">住宿訊息<span class="badge" id="unread-badge">1</span></li>
+        <li>住宿評鑑</li>
+        <li>AgodaVIP</li>
+        <li>A金回饋</li>
+        <li>PointsMAX</li>
+        <li>個人資料</li>
+      </ul>
+    </aside>
+
+    <!-- 右側收件匣三欄區塊 -->
+    <main class="inbox-main">
+      <!-- 欄位 1：對話列表 -->
+      <section class="thread-list">
+        <div class="thread-item active">
+          <h4>輕鬆趣文旅</h4>
+          <p id="thread-preview">
+            請注意您透過Agoda預訂的輕鬆趣文旅，尚未扣款成功。請盡快完成支付，以確保您的訂單有效。下方的安全連結將協助您完成接下來的步驟:
+          </p>
+          <small>2026年11月24日</small>
+        </div>
+      </section>
+
+      <!-- 欄位 2：聊天內容與輸入框 -->
+      <section class="chat-area">
+        <header class="chat-header">
+          <h3>輕鬆趣文旅</h3>
+          <small>Taipei, Taiwan ・ 2026年11月24日</small>
+        </header>
+
+        <div class="chat-messages" id="chat-messages">
+          <!-- 訂單摘要提示（含頭貼與時間） -->
+          <div class="message-row incoming">
+            <div class="chat-avatar hotel-avatar">輕</div>
+            <div class="message-content">
+              <div class="message-bubble0">
+                <p><strong>預定住宿名稱：</strong>輕鬆趣文旅</p>
+                <p><strong>住房期間：</strong>March 30, 2026 入住 / April 01, 2026 退房</p>
+              </div>
+              <span class="message-time">2026/11/24 14:20</span>
+            </div>
+          </div>
+
+          <!-- 住宿/系統訊息（含頭貼與時間） -->
+          <div class="message-row incoming">
+            <div class="chat-avatar hotel-avatar">輕</div>
+            <div class="message-content">
+              <div class="message-bubble">
+                <p>Dear Alice:</p>
+                <p>請注意您透過Agoda預訂的輕鬆趣文旅，尚未扣款成功。請盡快完成支付，以確保您的訂單有效。下方的安全連結將協助您完成接下來的步驟：</p>
+                <a href="#">點擊這裡</a>
+              </div>
+              <span class="message-time">2026/11/24 14:21</span>
+            </div>
+          </div>
+        </div>
+
+        <footer class="chat-input">
+          <input type="text" id="message-input" placeholder="輸入您想傳給住宿的完整訊息">
+          <button type="button" id="send-btn">傳送</button>
+        </footer>
+      </section>
+
+      <!-- 欄位 3：訂單聯絡資訊 -->
+      <aside class="booking-info">
+        <p><strong>Booking ID:</strong> 123456789755</p>
+        <a href="tel:+81334567345">+81334567345</a>
+        <a href="#" id="email-hotel-link">寄信給住宿</a>
+        <a href="#" id="view-booking-link">查看訂單詳情</a>
+      </aside>
+    </main>
+  </div>
+
+  <!-- 引入外部 JavaScript 檔案 -->
+  <script src="script.js"></script>
+</body>
+</html>

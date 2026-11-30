@@ -1,0 +1,436 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+/* ================= 上方網站導覽橫幅 ================= */
+.top-navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-inner {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.brand-logo img {
+  display: block;
+  object-fit: contain;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.user-profile:hover {
+  background-color: #f5f7fa;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  background-color: #e65100;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.user-details {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.user-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2a2a2e;
+}
+
+.vip-tag {
+  display: flex;
+  font-size: 10px;
+  font-weight: bold;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.vip-dark {
+  background-color: #2b2b2b;
+  color: #fff;
+  padding: 1px 5px;
+}
+
+.vip-bronze {
+  background-color: #b08d57;
+  color: #fff;
+  padding: 1px 6px;
+}
+
+.agoda-cash {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #444;
+  cursor: pointer;
+  border-left: 1px solid #e0e0e0;
+  padding-left: 18px;
+}
+
+.cash-icon {
+  background-color: #5c6bc0;
+  color: #fff;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.dropdown-arrow {
+  font-size: 10px;
+  color: #888;
+}
+
+/* ================= 下方主內容區 ================= */
+.page-container {
+  display: flex;
+  max-width: 1200px;
+  margin: 24px auto;
+  gap: 20px;
+  padding: 0 15px;
+}
+
+/* 1. 左側側邊導覽列 */
+.sidebar {
+  width: 220px;
+  background: #fff;
+  border-radius: 8px;
+  padding: 12px 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  align-self: flex-start;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  padding: 13px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.sidebar li:hover {
+  background-color: #f8f9fa;
+}
+
+.sidebar li.active {
+  background-color: #eef5ff;
+  color: #2067da;
+  font-weight: bold;
+  border-left: 4px solid #2067da;
+}
+
+.badge {
+  background: #e12d2d;
+  color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 7px;
+  border-radius: 12px;
+}
+
+/* 右側收件匣主區塊（三欄式設計） */
+.inbox-main {
+  flex: 1;
+  display: flex;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  height: 560px;
+  overflow: hidden;
+}
+
+/* 2. 對話列表欄 */
+.thread-list {
+  width: 250px;
+  border-right: 1px solid #e0e0e0;
+  overflow-y: auto;
+}
+
+.thread-item {
+  padding: 16px;
+  background: #f0f4f8;
+  border-bottom: 1px solid #e0e0e0;
+  cursor: pointer;
+}
+
+.thread-item h4 {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+.thread-item p {
+  font-size: 12px;
+  color: #555;
+  line-height: 1.4;
+  margin-bottom: 6px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.thread-item small {
+  font-size: 11px;
+  color: #888;
+  display: block;
+}
+
+/* 3. 中央訊息對話欄 */
+.chat-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #e0e0e0;
+}
+
+.chat-header {
+  padding: 16px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.chat-header h3 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.chat-header small {
+  color: #777;
+  font-size: 12px;
+}
+
+.chat-messages {
+  flex: 1;
+  padding: 16px;
+  background: #fafafa;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* 新增：單則訊息列（包含頭貼與內容容器） */
+.message-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  max-width: 85%;
+}
+
+.message-row.incoming {
+  align-self: flex-start;
+}
+
+.message-row.outgoing {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+
+/* 聊天室頭貼樣式 */
+.chat-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: bold;
+  flex-shrink: 0;
+  color: #fff;
+}
+
+
+.hotel-avatar {
+  background-color: #00897b;
+}
+
+.user-chat-avatar {
+  background-color: #e65100;
+}
+
+/* 訊息氣泡與時間的垂直容器 */
+.message-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.message-row.incoming .message-content {
+  align-items: flex-start;
+}
+
+.message-row.outgoing .message-content {
+  align-items: flex-end;
+}
+
+/* 訂單資訊卡片氣泡 */
+.message-bubble0 {
+  background: #eef4fc;
+  border: 1px solid #d0e1f9;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #2c3e50;
+}
+
+/* 一般訊息氣泡 */
+.message-bubble {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  padding: 12px 15px;
+  font-size: 14px;
+  line-height: 1.6;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.message-bubble p {
+  margin-bottom: 6px;
+}
+
+.message-bubble a {
+  display: inline-block;
+  margin-top: 4px;
+  color: #2067da;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.message-bubble.user-message {
+  background: #2067da;
+  color: #fff;
+  border-color: #2067da;
+}
+
+/* 傳送時間樣式 */
+.message-time {
+  font-size: 11px;
+  color: #888;
+  padding: 0 2px;
+}
+
+.chat-input {
+  padding: 12px 16px;
+  border-top: 1px solid #e0e0e0;
+  background: #fff;
+  display: flex;
+  gap: 10px;
+}
+
+.chat-input input {
+  flex: 1;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 9px 12px;
+  font-size: 14px;
+  outline: none;
+}
+
+.chat-input input:focus {
+  border-color: #2067da;
+}
+
+.chat-input button {
+  background: #2067da;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 0 18px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.chat-input button:hover {
+  background: #1752b3;
+}
+
+/* 4. 右側訂單資訊欄 */
+.booking-info {
+  width: 240px;
+  padding: 16px;
+  font-size: 13px;
+  background: #fff;
+}
+
+.booking-info p {
+  margin-bottom: 14px;
+  color: #333;
+}
+
+.booking-info a {
+  display: block;
+  color: #2067da;
+  text-decoration: none;
+  margin-bottom: 12px;
+}
+
+.booking-info a:hover {
+  text-decoration: underline;
+}
