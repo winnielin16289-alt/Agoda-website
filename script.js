@@ -92,7 +92,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // 4. 右側訂單連結點擊提示
   viewBookingLink.addEventListener("click", (e) => {
     e.preventDefault();
-    alert("訂單編號：123456789755\n住宿名稱：輕鬆趣文旅 (Tokyo, Japan)\n入住日期：March 30, 2026 - April 01, 2026");
+    alert("住宿名稱：輕鬆趣文旅 (Tokyo, Japan)\n入住日期：March 30, 2026 - April 01, 2026");
   });
 
   emailHotelLink.addEventListener("click", (e) => {
